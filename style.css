@@ -1,0 +1,105 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* ---------------- HEADER ---------------- */
+.topo {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* ---------------- SOBRE ---------------- */
+.sobre {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    padding: 40px;
+    align-items: center;
+}
+
+.sobre img {
+    width: 75%;
+    border-radius: 8px;
+}
+
+.sobre-texto h2 {
+    margin-bottom: 15px;
+}
+
+.sobre-texto p {
+    line-height: 1.6;
+}
+
+/* ---------------- PRODUTOS ---------------- */
+.produtos {
+    padding: 40px;
+    text-align: center;
+}
+
+.grid-produtos {
+    margin-top: 30px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.produto {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.produto img {
+    width: 100%;
+    border-radius: 5px;
+}
+
+.produto h3 {
+    margin: 10px 0;
+}
+
+.produto button {
+    margin-top: 10px;
+    padding: 10px 15px;
+    background: #333;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.produto button:hover {
+    background: #555;
+}
+
+/* ---------------- MEDIA QUERIES ---------------- */
+
+/* 📱 MOBILE - até 640px */
+@media (max-width: 640px) {
+    .sobre {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .grid-produtos {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* 📱 TABLET - 641px até 1023px */
+@media (min-width: 641px) and (max-width: 1023px) {
+    .sobre {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .grid-produtos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* 🖥️ DESKTOP - 1024px+ (já é o padrão) */
